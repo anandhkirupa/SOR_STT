@@ -1,0 +1,357 @@
+{
+  "text": " A phoneme is a unit of sound in a word. Is the phoneme for the letter M. Is the phoneme for the letter A. Is the phoneme for the letter T. Phonemes can be put together to make words.  We use this notation in our manuals to show when we are referring to a phoneme. This is the phoneme on. Phonemes can be made up of one, two, three, four or more letters. When a combination of these letters make one single sound, for example, p-ch. I or A, it is called a phoneme.",
+  "phonemes": "AH0 F OW1 N IY0 M IH1 Z AH0 Y UW1 N AH0 T AH1 V S AW1 N D IH0 N W ER1 D   . IH1 Z DH AH0 F AO1 R L EH1 T ER0 EH1 M   . AH0   . T IY1   . F OW1 N IY0 M Z K AE1 N B IY1 P UH1 T T AH0 G EH1 DH ER0 T UW1 M EY1 K W ER1 D Z   . W IY1 Y UW1 S DH IH1 S N OW0 T EY1 SH AH0 N AW1 ER0 M AE1 N Y UW0 AH0 L Z SH OW1 W EH1 N W IY1 AA1 R R IH0 F ER1 IH0 NG F OW1 N IY0 M   . DH IH1 S AA1 N   . M EY1 D AH1 P W AH1 N   , T UW1   , TH R IY1   , F AO1 R AO1 R M AO1 R L EH1 T ER0 Z   . W EH1 N K AA2 M B AH0 N EY1 SH AH0 N DH IY1 Z L EH1 T ER0 Z W AH1 N S IH1 NG G AH0 L S AW1 N D   , IH0 G Z AE1 M P AH0 L   , EH1 CH IH1 K S   . AY1 AH0   , IH1 T K AO1 L D",
+  "word_to_phonemes": {
+    "A": [
+      "AH0"
+    ],
+    "phoneme": [
+      "F",
+      "OW1",
+      "N",
+      "IY0",
+      "M"
+    ],
+    "is": [
+      "IH1",
+      "Z"
+    ],
+    "a": [
+      "AH0"
+    ],
+    "unit": [
+      "Y",
+      "UW1",
+      "N",
+      "AH0",
+      "T"
+    ],
+    "of": [
+      "AH1",
+      "V"
+    ],
+    "sound": [
+      "S",
+      "AW1",
+      "N",
+      "D"
+    ],
+    "in": [
+      "IH0",
+      "N"
+    ],
+    "word.": [
+      "W",
+      "ER1",
+      "D",
+      " ",
+      "."
+    ],
+    "Is": [
+      "IH1",
+      "Z"
+    ],
+    "the": [
+      "DH",
+      "AH0"
+    ],
+    "for": [
+      "F",
+      "AO1",
+      "R"
+    ],
+    "letter": [
+      "L",
+      "EH1",
+      "T",
+      "ER0"
+    ],
+    "M.": [
+      "EH1",
+      "M",
+      " ",
+      "."
+    ],
+    "A.": [
+      "AH0",
+      " ",
+      "."
+    ],
+    "T.": [
+      "T",
+      "IY1",
+      " ",
+      "."
+    ],
+    "Phonemes": [
+      "F",
+      "OW1",
+      "N",
+      "IY0",
+      "M",
+      "Z"
+    ],
+    "can": [
+      "K",
+      "AE1",
+      "N"
+    ],
+    "be": [
+      "B",
+      "IY1"
+    ],
+    "put": [
+      "P",
+      "UH1",
+      "T"
+    ],
+    "together": [
+      "T",
+      "AH0",
+      "G",
+      "EH1",
+      "DH",
+      "ER0"
+    ],
+    "to": [
+      "T",
+      "UW1"
+    ],
+    "make": [
+      "M",
+      "EY1",
+      "K"
+    ],
+    "words.": [
+      "W",
+      "ER1",
+      "D",
+      "Z",
+      " ",
+      "."
+    ],
+    "We": [
+      "W",
+      "IY1"
+    ],
+    "use": [
+      "Y",
+      "UW1",
+      "S"
+    ],
+    "this": [
+      "DH",
+      "IH1",
+      "S"
+    ],
+    "notation": [
+      "N",
+      "OW0",
+      "T",
+      "EY1",
+      "SH",
+      "AH0",
+      "N"
+    ],
+    "our": [
+      "AW1",
+      "ER0"
+    ],
+    "manuals": [
+      "M",
+      "AE1",
+      "N",
+      "Y",
+      "UW0",
+      "AH0",
+      "L",
+      "Z"
+    ],
+    "show": [
+      "SH",
+      "OW1"
+    ],
+    "when": [
+      "W",
+      "EH1",
+      "N"
+    ],
+    "we": [
+      "W",
+      "IY1"
+    ],
+    "are": [
+      "AA1",
+      "R"
+    ],
+    "referring": [
+      "R",
+      "IH0",
+      "F",
+      "ER1",
+      "IH0",
+      "NG"
+    ],
+    "phoneme.": [
+      "F",
+      "OW1",
+      "N",
+      "IY0",
+      "M",
+      " ",
+      "."
+    ],
+    "This": [
+      "DH",
+      "IH1",
+      "S"
+    ],
+    "on.": [
+      "AA1",
+      "N",
+      " ",
+      "."
+    ],
+    "made": [
+      "M",
+      "EY1",
+      "D"
+    ],
+    "up": [
+      "AH1",
+      "P"
+    ],
+    "one,": [
+      "W",
+      "AH1",
+      "N",
+      " ",
+      ","
+    ],
+    "two,": [
+      "T",
+      "UW1",
+      " ",
+      ","
+    ],
+    "three,": [
+      "TH",
+      "R",
+      "IY1",
+      " ",
+      ","
+    ],
+    "four": [
+      "F",
+      "AO1",
+      "R"
+    ],
+    "or": [
+      "AO1",
+      "R"
+    ],
+    "more": [
+      "M",
+      "AO1",
+      "R"
+    ],
+    "letters.": [
+      "L",
+      "EH1",
+      "T",
+      "ER0",
+      "Z",
+      " ",
+      "."
+    ],
+    "When": [
+      "W",
+      "EH1",
+      "N"
+    ],
+    "combination": [
+      "K",
+      "AA2",
+      "M",
+      "B",
+      "AH0",
+      "N",
+      "EY1",
+      "SH",
+      "AH0",
+      "N"
+    ],
+    "these": [
+      "DH",
+      "IY1",
+      "Z"
+    ],
+    "letters": [
+      "L",
+      "EH1",
+      "T",
+      "ER0",
+      "Z"
+    ],
+    "one": [
+      "W",
+      "AH1",
+      "N"
+    ],
+    "single": [
+      "S",
+      "IH1",
+      "NG",
+      "G",
+      "AH0",
+      "L"
+    ],
+    "sound,": [
+      "S",
+      "AW1",
+      "N",
+      "D",
+      " ",
+      ","
+    ],
+    "example,": [
+      "IH0",
+      "G",
+      "Z",
+      "AE1",
+      "M",
+      "P",
+      "AH0",
+      "L",
+      " ",
+      ","
+    ],
+    "p-ch.": [
+      "EH1",
+      "CH",
+      "IH1",
+      "K",
+      "S",
+      " ",
+      "."
+    ],
+    "I": [
+      "AY1"
+    ],
+    "A,": [
+      "AH0",
+      " ",
+      ","
+    ],
+    "it": [
+      "IH1",
+      "T"
+    ],
+    "called": [
+      "K",
+      "AO1",
+      "L",
+      "D"
+    ]
+  }
+}
